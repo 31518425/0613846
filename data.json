@@ -805,151 +805,151 @@
         "season": 1,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/3EwkiSokUJRkAwB3b3bFG3J8IoA.jpg",
             "server1_url": "https://ravok.buzz/video/5c936263f3428a40227908d5a3847c0b",
             "server2_url": "https://player.abyssplayer.com/sguZraTLy"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/doSXhn8nksQiEMadwjPboPpqMih.jpg",
             "server1_url": "https://ravok.buzz/video/d707329bece455a462b58ce00d1194c9",
             "server2_url": "https://player.abyssplayer.com/n3PpPT9LYc"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/fnU8bxU1WFGD8PBmpK5g9pVqvnO.jpg",
             "server1_url": "https://ravok.buzz/video/437d7d1d97917cd627a34a6a0fb41136",
             "server2_url": "https://player.abyssplayer.com/4v75YuRzE"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/6P3Gi8Vd4hKivG6eObP9xkkmp3U.jpg",
             "server1_url": "https://ravok.buzz/video/0f840be9b8db4d3fbd5ba2ce59211f55",
             "server2_url": "https://player.abyssplayer.com/8SP9MTNeF"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/p6xiuE29RVPsWxcgcanYXYLHNV8.jpg",
             "server1_url": "https://ravok.buzz/video/d240e3d38a8882ecad8633c8f9c78c9b",
             "server2_url": "https://player.abyssplayer.com/q0hDxyIsF"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/Bz7DUuidlzte62jEGxj77Tbo9F.jpg",
             "server1_url": "https://ravok.buzz/video/2ba596643cbbbc20318224181fa46b28",
             "server2_url": "https://player.abyssplayer.com/yNSH2FkOV"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/leOi8od9ICYohkmOdkXQaxpzwxi.jpg",
             "server1_url": "https://ravok.buzz/video/168908dd3227b8358eababa07fcaf091",
             "server2_url": "https://player.abyssplayer.com/lMCcnr7jh"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/1XTMlVeQCyR3ipNNOiCcbD6tbQm.jpg",
             "server1_url": "https://ravok.buzz/video/ef4e3b775c934dada217712d76f3d51f",
             "server2_url": "https://player.abyssplayer.com/J4z_B6ZJr"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/hwinEmHq9EqZEKb0AbQOg3BAKbr.jpg",
             "server1_url": "https://ravok.buzz/video/6395ebd0f4b478145ecfbaf939454fa4",
             "server2_url": "https://player.abyssplayer.com/7lK8ERR5o"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/deSqORCVDxymHfwYrGSKxyskk35.jpg",
             "server1_url": "https://ravok.buzz/video/9232fe81225bcaef853ae32870a2b0fe",
             "server2_url": "https://player.abyssplayer.com/o6Y5lfjJG"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/mzfXcUlUHLvUaE5N8kxQpzX0VjZ.jpg",
             "server1_url": "https://ravok.buzz/video/e6cb2a3c14431b55aa50c06529eaa21b",
             "server2_url": "https://player.abyssplayer.com/x2ePCiqoy"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/tKsF1hXN2c9rEADXZXv5A53OnfE.jpg",
             "server1_url": "https://ravok.buzz/video/1c1d4df596d01da60385f0bb17a4a9e0",
             "server2_url": "https://player.abyssplayer.com/Eo1zVbHLg"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/jllCVqdGKqulhpGA91hsULoLQzq.jpg",
             "server1_url": "https://ravok.buzz/video/a3d68b461bd9d3533ee1dd3ce4628ed4",
             "server2_url": "https://player.abyssplayer.com/KvtFStffK"
           },
           {
-            "episode": null,
+            "episode": 14,
             "episode_img": "https://image.tmdb.org/t/p/original/dAnNCIJQ8Xyk0pAXR9hnfFFWAPG.jpg",
             "server1_url": "https://ravok.buzz/video/3cef96dcc9b8035d23f69e30bb19218a",
             "server2_url": "https://player.abyssplayer.com/UziD0lGOi"
           },
           {
-            "episode": null,
+            "episode": 15,
             "episode_img": "https://image.tmdb.org/t/p/original/coHlfqor3MWQ2lG0zE88cRuKxrT.jpg",
             "server1_url": "https://ravok.buzz/video/58e4d44e550d0f7ee0a23d6b02d9b0db",
             "server2_url": "https://player.abyssplayer.com/_e7OgvX2u"
           },
           {
-            "episode": null,
+            "episode": 16,
             "episode_img": "https://image.tmdb.org/t/p/original/59C1e44yS2dEhRrqPKuIHgrj3tp.jpg",
             "server1_url": "https://ravok.buzz/video/c4b31ce7d95c75ca70d50c19aef08bf1",
             "server2_url": "https://player.abyssplayer.com/cdWTiPDZz"
           },
           {
-            "episode": null,
+            "episode": 17,
             "episode_img": "https://image.tmdb.org/t/p/original/livubK1sXeMspQvQuP6Gpaw5KFe.jpg",
             "server1_url": "https://ravok.buzz/video/c8c41c4a18675a74e01c8a20e8a0f662",
             "server2_url": "https://player.abyssplayer.com/MO0AkTUuu"
           },
           {
-            "episode": null,
+            "episode": 18,
             "episode_img": "https://image.tmdb.org/t/p/original/nUBlB7YPCyJbFP1l1E3SKhlLT2U.jpg",
             "server1_url": "https://ravok.buzz/video/4b6538a44a1dfdc2b83477cd76dee98e",
             "server2_url": "https://player.abyssplayer.com/LH4G0jq_V"
           },
           {
-            "episode": null,
+            "episode": 19,
             "episode_img": "https://image.tmdb.org/t/p/original/x6PuN0UfSJqZtEd65KCBTgmKDNO.jpg",
             "server1_url": "https://ravok.buzz/video/64223ccf70bbb65a3a4aceac37e21016",
             "server2_url": "https://player.abyssplayer.com/eK7xnhWCs"
           },
           {
-            "episode": null,
+            "episode": 20,
             "episode_img": "https://image.tmdb.org/t/p/original/vJfXc0ZMs3oFX0Fv2CzRq9wa3vP.jpg",
             "server1_url": "https://ravok.buzz/video/2f885d0fbe2e131bfc9d98363e55d1d4",
             "server2_url": "https://player.abyssplayer.com/hcN0YjSxd"
           },
           {
-            "episode": null,
+            "episode": 21,
             "episode_img": "https://image.tmdb.org/t/p/original/7DriUfJcRf13dekUd4PXjmmvm0B.jpg",
             "server1_url": "https://ravok.buzz/video/b55ec28c52d5f6205684a473a2193564",
             "server2_url": "https://player.abyssplayer.com/74Ftqpx5F"
           },
           {
-            "episode": null,
+            "episode": 22,
             "episode_img": "https://image.tmdb.org/t/p/original/60qfep8Wg7ir8Uo2eneTlXXOjXU.jpg",
             "server1_url": "https://ravok.buzz/video/92262bf907af914b95a0fc33c3f33bf6",
             "server2_url": "https://player.abyssplayer.com/BdleGe7sR"
           },
           {
-            "episode": null,
+            "episode": 23,
             "episode_img": "https://image.tmdb.org/t/p/original/shW5hWBz1sgrefmRBZfwqWhgbYH.jpg",
             "server1_url": "https://ravok.buzz/video/8d6dc35e506fc23349dd10ee68dabb64",
             "server2_url": "https://player.abyssplayer.com/MlrjtEdhj"
           },
           {
-            "episode": null,
+            "episode": 24,
             "episode_img": "https://image.tmdb.org/t/p/original/bGW5Bn1sIRttSxAHNc3ac180CCU.jpg",
             "server1_url": "https://ravok.buzz/video/3df1d4b96d8976ff5986393e8767f5b2",
             "server2_url": "https://player.abyssplayer.com/e_eREpNxv"
           },
           {
-            "episode": null,
+            "episode": 25,
             "episode_img": "https://image.tmdb.org/t/p/original/wU3Wjkp0X0rzhDOEfIpHqV5oj8z.jpg",
             "server1_url": "https://ravok.buzz/video/74bba22728b6185eec06286af6bec36d",
             "server2_url": "https://player.abyssplayer.com/TK4fz3C5q"
@@ -960,73 +960,73 @@
         "season": 2,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/mpVApVSbI1zxcjFoVDq9CmLGZz2.jpg",
             "server1_url": "https://ravok.buzz/video/b7892fb3c2f009c65f686f6355c895b5",
             "server2_url": "https://player.abyssplayer.com/cCxQQ5004"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/5viUJ3xTB671VJPRcDF3NTPqnm2.jpg",
             "server1_url": "https://ravok.buzz/video/90794e3b050f815354e3e29e977a88ab",
             "server2_url": "https://player.abyssplayer.com/XrITZjAn1"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/dhTVyMbXdVn9YD5zkp0B0s3uoSK.jpg",
             "server1_url": "https://ravok.buzz/video/e820a45f1dfc7b95282d10b6087e11c0",
             "server2_url": "https://player.abyssplayer.com/KcqUs-fm6"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/sVq8TsjDNBN1gHFSM77Xa0i7SK7.jpg",
             "server1_url": "https://ravok.buzz/video/bea5955b308361a1b07bc55042e25e54",
             "server2_url": "https://player.abyssplayer.com/kjCe-IyZY"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/AfAnj59eaJJqLuv2rIbXGW8BDvx.jpg",
             "server1_url": "https://ravok.buzz/video/4daa3db355ef2b0e64b472968cb70f0d",
             "server2_url": "https://player.abyssplayer.com/8OUR5Rtwf"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/2LQGL9Dy9Vu0YN6Xz0rZ5toKL5z.jpg",
             "server1_url": "https://ravok.buzz/video/043c3d7e489c69b48737cc0c92d0f3a2",
             "server2_url": "https://player.abyssplayer.com/84oQWTrCF"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/czGd1jqRkC6jdb9O6F1W23PqVvU.jpg",
             "server1_url": "https://ravok.buzz/video/d2ed45a52bc0edfa11c2064e9edee8bf",
             "server2_url": "https://player.abyssplayer.com/2kXLb1Fiz"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/10IDii3X575FA0D4L70ZTg7akG7.jpg",
             "server1_url": "https://ravok.buzz/video/9f53d83ec0691550f7d2507d57f4f5a2",
             "server2_url": "https://player.abyssplayer.com/A1jPHaNQjC"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/eMaaFAg0sEptNGHArVFcx05jqw5.jpg",
             "server1_url": "https://ravok.buzz/video/1cc3633c579a90cfdd895e64021e2163",
             "server2_url": "https://player.abyssplayer.com/GtROnFBV8"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/8gr55smtH8io8p3X9kDIfZt1zH4.jpg",
             "server1_url": "https://ravok.buzz/video/0d0871f0806eae32d30983b62252da50",
             "server2_url": "https://player.abyssplayer.com/e1Qbu8CeNi"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/z3b8l9AXiDWsiuaVAPXua7WEaGw.jpg",
             "server1_url": "https://ravok.buzz/video/d045c59a90d7587d8d671b5f5aec4e7c",
             "server2_url": "https://player.abyssplayer.com/no8yE4nbI"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/y6vAKe2G3eWJ4HmobVIShSZsQVY.jpg",
             "server1_url": "https://ravok.buzz/video/1f4477bad7af3616c1f933a02bfabe4e",
             "server2_url": "https://player.abyssplayer.com/btSaU0yLw"
@@ -1067,43 +1067,43 @@
             "server2_url": null
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/iu1XsRFFwbsKMBEJFA3qS21Oqq0.jpg",
             "server1_url": "https://ravok.buzz/video/0a03d5e4473c0629cfb20c5c31543b06",
             "server2_url": null
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/uMG8Q4qOW9mylprtObh1CdAU8RN.jpg",
             "server1_url": "https://ravok.buzz/video/bb27b25e4c03d002e86f30c7d7eae6c3",
             "server2_url": null
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/9l5HcKhM5FSfsbWK3VuuPdRXzcR.jpg",
             "server1_url": "https://ravok.buzz/video/412301454090d60344e086faf8a54906",
             "server2_url": "https://player.abyssplayer.com/c1uCJ45Ab"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/tnUsOYgRvFoT4S9ECnzmbjt6dbD.jpg",
             "server1_url": "https://ravok.buzz/video/bf9b5a850f9afd054eb3bcd288c246c9",
             "server2_url": "https://player.abyssplayer.com/LY5sqpDqV"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/7salXWEvI0qNNIrhhfpooYycOzG.jpg",
             "server1_url": "https://ravok.buzz/video/23f3edf04bc94958c8edbd1f02d9e135",
             "server2_url": "https://player.abyssplayer.com/K3xatIxgt"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/w4eE6Jb9iH9XnY4Fab3pJhm0FFE.jpg",
             "server1_url": "https://ravok.buzz/video/6a557d1f3d1e0bd9ebe6ca140a1e5194",
             "server2_url": "https://player.abyssplayer.com/JL5qEzh3R"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/v3WtCM3IZMZZaPWQQIb4xpoQWKX.jpg",
             "server1_url": "https://ravok.buzz/video/3b847a075d85556882ccb050e82ab665",
             "server2_url": "https://player.abyssplayer.com/JJ7wZDO14"
@@ -2753,13 +2753,13 @@
             "server2_url": "https://player.abyssplayer.com/YXaGKxMXX"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/igc9g4lPXA9LfJJq6ljMzZZBTr8.jpg",
             "server1_url": "https://ravok.buzz/video/72f9f967c43ce5c44ea12bf78ae63eaf",
             "server2_url": null
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/wH70Brocp4BYrGeXmIUkbm2JrU9.jpg",
             "server1_url": "https://ravok.buzz/video/6a979d4a9cf85135408529edc8a133d0",
             "server2_url": null
@@ -3881,79 +3881,79 @@
         "season": 1,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/v8LeJjeJeyiZPqElnDG0FZQpABf.jpg",
             "server1_url": "https://ravok.buzz/video/99f59c0842e83c808dd1813b48a37c6a",
             "server2_url": "https://player.abyssplayer.com/h6nL02AbE"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/4Aa6blmgqkJDVDrf70Un1hXfjIT.jpg",
             "server1_url": "https://ravok.buzz/video/8cbd005a556ccd4211ce43f309bc0eac",
             "server2_url": "https://player.abyssplayer.com/R01H5goFD"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/2s5kN4gHjS6dsIZBtB12TY6BuLY.jpg",
             "server1_url": "https://ravok.buzz/video/123b7f02433572a0a560e620311a469c",
             "server2_url": "https://player.abyssplayer.com/TjpNTELdh"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/hfCtoXr6qQJFUmYSgwuoWMBhgdo.jpg",
             "server1_url": "https://ravok.buzz/video/6ee69d3769e832ec77c9584e0b7ba112",
             "server2_url": "https://player.abyssplayer.com/gkv2Wn_4I"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/w9q8vlZtZ5OuMAQ100iI8hB5bAq.jpg",
             "server1_url": "https://ravok.buzz/video/269d837afada308dd4aeab28ca2d57e4",
             "server2_url": "https://player.abyssplayer.com/U6PM8wCA5"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/vk7rVSAo7VHTUsXEPkZjrOwYICI.jpg",
             "server1_url": "https://ravok.buzz/video/3837a451cd0abc5ce4069304c5442c87",
             "server2_url": "https://player.abyssplayer.com/UkMuXKPRw"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/vZn3Ri5a7LRDYq4qde8KAlUADqA.jpg",
             "server1_url": "https://ravok.buzz/video/add217938e07bb1fd8796e0315b88c10",
             "server2_url": "https://player.abyssplayer.com/wpE8E_qgY"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/sjHC0vaEDAiMFhRHNGP0NvpVj9E.jpg",
             "server1_url": "https://ravok.buzz/video/da4902cb0bc38210839714ebdcf0efc3",
             "server2_url": "https://player.abyssplayer.com/iiw4gbM55"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/3qRWc2Pqd7NspfToTjUF3x9blCq.jpg",
             "server1_url": "https://ravok.buzz/video/7b66b4fd401a271a1c7224027ce111bc",
             "server2_url": "https://player.abyssplayer.com/UtDUQV8Uc9"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/i3u5sYPEWBBNnXdtUScVXtJX0QF.jpg",
             "server1_url": "https://ravok.buzz/video/ee8fe9093fbbb687bef15a38facc44d2",
             "server2_url": "https://player.abyssplayer.com/fQfqTWIdE"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/5fqO2bpH9MwUCwU5fqFscx0Yzm5.jpg",
             "server1_url": "https://ravok.buzz/video/3baa271bc35fe054c86928f7016e8ae6",
             "server2_url": "https://player.abyssplayer.com/IW0VO81nF"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/5nMz0H4GY8XiHVIfS8FqOxBKcsu.jpg",
             "server1_url": "https://ravok.buzz/video/ea159dc9788ffac311592613b7f71fbb",
             "server2_url": "https://player.abyssplayer.com/oG73MOiZY"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/9qQLLKmEXCcIZy38AAKofzVpH6T.jpg",
             "server1_url": "https://ravok.buzz/video/1a68e5f4ade56ed1d4bf273e55510750",
             "server2_url": "https://player.abyssplayer.com/-d3vjCtq3"
@@ -3964,151 +3964,151 @@
         "season": 2,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/990nN2loj7j1NzqWVf5JbxNIQZD.jpg",
             "server1_url": "https://ravok.buzz/video/5f14615696649541a025d3d0f8e0447f",
             "server2_url": "https://player.abyssplayer.com/z3RFNpbgT"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/jSUUHX8mJmi9jYkTYjHoir3luKx.jpg",
             "server1_url": "https://ravok.buzz/video/70fcb77e6349f4467edd7227baa73222",
             "server2_url": "https://player.abyssplayer.com/hP2ACMdVz"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/2zQEdjE2pxlTgDmGHTbq48M66Z5.jpg",
             "server1_url": "https://ravok.buzz/video/326a8c055c0d04f5b06544665d8bb3ea",
             "server2_url": "https://player.abyssplayer.com/1PTtLZTpt"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/pbCRVejJJF5tOd2c7DdxbqmCf5p.jpg",
             "server1_url": "https://ravok.buzz/video/0abdc563a06105aee3c6136871c9f4d1",
             "server2_url": "https://player.abyssplayer.com/meUggIWjv"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/dQGJ9LmiQrMtdSsh7wA5W3aCWJt.jpg",
             "server1_url": "https://ravok.buzz/video/92049debbe566ca5782a3045cf300a3c",
             "server2_url": "https://player.abyssplayer.com/B7aM3z5qT"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/pacgtKLJvhOBdoNjzXgTbJwYrlE.jpg",
             "server1_url": "https://ravok.buzz/video/23af4b45f1e166141a790d1a3126e77a",
             "server2_url": "https://player.abyssplayer.com/AwBhFbCXz"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/c7QUEodtTFbEuwRWhWruZBQg9tc.jpg",
             "server1_url": "https://ravok.buzz/video/d254c8a084d4545bd80577481aa03076",
             "server2_url": "https://player.abyssplayer.com/8HDxoaAss"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/jv23cLR0QKb8TJ6rjdZ2qSCZH9T.jpg",
             "server1_url": "https://ravok.buzz/video/3f53d7190148675e3cd472fc826828c5",
             "server2_url": "https://player.abyssplayer.com/6ntg885LC"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/oCE0YzSXLTMR0fNAtL1pxHKoWrN.jpg",
             "server1_url": "https://ravok.buzz/video/ea204361fe7f024b130143eb3e189a18",
             "server2_url": "https://player.abyssplayer.com/N6JezeasT"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/xrrFPcAVY9FCYKGeKdTjlYPWEPk.jpg",
             "server1_url": "https://ravok.buzz/video/d095a94d20dcaf7aa07301948549bede",
             "server2_url": "https://player.abyssplayer.com/C1O_58duq"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/vAggBaCiabSYZT9TPkOwmATz4WA.jpg",
             "server1_url": "https://ravok.buzz/video/d20be76a86c0d71c75035fced631f874",
             "server2_url": "https://player.abyssplayer.com/osnyNyTlq"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/iEAHq4YEwvW4KPEBCXPtYkUEbp3.jpg",
             "server1_url": "https://ravok.buzz/video/d69116f8b0140cdeb1f99a4d5096ffe4",
             "server2_url": "https://player.abyssplayer.com/oKQQov2WU"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/pryUQihr9rDyhbi5GCh8YkO8dIE.jpg",
             "server1_url": "https://ravok.buzz/video/4ebd440d99504722d80de606ea8507da",
             "server2_url": "https://player.abyssplayer.com/584PenQpR"
           },
           {
-            "episode": null,
+            "episode": 14,
             "episode_img": "https://image.tmdb.org/t/p/original/wli0QbsPQXM5rqGEjm2otWAMKhR.jpg",
             "server1_url": "https://ravok.buzz/video/794288f252f45d35735a13853e605939",
             "server2_url": "https://player.abyssplayer.com/jVeRe8354"
           },
           {
-            "episode": null,
+            "episode": 15,
             "episode_img": "https://image.tmdb.org/t/p/original/wbQeN6iHHc5NtfQImDMTX83wxJA.jpg",
             "server1_url": "https://ravok.buzz/video/8aec51422b30d61bce078b27f0babeb1",
             "server2_url": "https://player.abyssplayer.com/qWvtOFSbY"
           },
           {
-            "episode": null,
+            "episode": 16,
             "episode_img": "https://image.tmdb.org/t/p/original/sy4x22W7mzpSzdcENPXsztmbXnJ.jpg",
             "server1_url": "https://ravok.buzz/video/505259756244493872b7709a8a01b536",
             "server2_url": "https://player.abyssplayer.com/uvxNjSbbB"
           },
           {
-            "episode": null,
+            "episode": 17,
             "episode_img": "https://image.tmdb.org/t/p/original/r8bwG9Uur1KfNsFKhE8m9VJlUN9.jpg",
             "server1_url": "https://ravok.buzz/video/f7e2b2b75b04175610e5a00c1e221ebb",
             "server2_url": "https://player.abyssplayer.com/yBZn6Y_Xp"
           },
           {
-            "episode": null,
+            "episode": 18,
             "episode_img": "https://image.tmdb.org/t/p/original/vKXtSJpnvBBiBdnKz90nlhiWcoI.jpg",
             "server1_url": "https://ravok.buzz/video/9fb7b048c96d44a0337f049e0a61ff06",
             "server2_url": "https://player.abyssplayer.com/-asQ24g09"
           },
           {
-            "episode": null,
+            "episode": 19,
             "episode_img": "https://image.tmdb.org/t/p/original/fPMY8vANaLtYEokGTEWlB1951X6.jpg",
             "server1_url": "https://ravok.buzz/video/d3b1fb02964aa64e257f9f26a31f72cf",
             "server2_url": "https://player.abyssplayer.com/Rlo9Bp2a6"
           },
           {
-            "episode": null,
+            "episode": 20,
             "episode_img": "https://image.tmdb.org/t/p/original/g7QnQCNfBQOmjo8HMr0oQkyQbdL.jpg",
             "server1_url": "https://ravok.buzz/video/300891a62162b960cf02ce3827bb363c",
             "server2_url": "https://player.abyssplayer.com/_HF-VuXRF"
           },
           {
-            "episode": null,
+            "episode": 21,
             "episode_img": "https://image.tmdb.org/t/p/original/h0QFP8dKtq6I0dOsljPh5uMjUET.jpg",
             "server1_url": "https://ravok.buzz/video/466accbac9a66b805ba50e42ad715740",
             "server2_url": "https://player.abyssplayer.com/YeM9fUbA9"
           },
           {
-            "episode": null,
+            "episode": 22,
             "episode_img": "https://image.tmdb.org/t/p/original/m0FDTSFuajTTXsQsdmE6gsrh0uF.jpg",
             "server1_url": "https://ravok.buzz/video/ab8aa05e782481f55fc1412a97e7ac34",
             "server2_url": "https://player.abyssplayer.com/0JFMKd3TF"
           },
           {
-            "episode": null,
+            "episode": 23,
             "episode_img": "https://image.tmdb.org/t/p/original/edmDKyqrYDtp53b5uCylfS5gFY9.jpg",
             "server1_url": "https://ravok.buzz/video/ca43108ded5aabc7793d3f9b928cdd54",
             "server2_url": "https://player.abyssplayer.com/UK3lIPt7J"
           },
           {
-            "episode": null,
+            "episode": 24,
             "episode_img": "https://image.tmdb.org/t/p/original/ayJOzAE2dG2Sg3Ds5yCzOF9S4sj.jpg",
             "server1_url": "https://ravok.buzz/video/0a65e195cb51418279b6fa8d96847a60",
             "server2_url": "https://player.abyssplayer.com/-mxvap0kE"
           },
           {
-            "episode": null,
+            "episode": 25,
             "episode_img": "https://image.tmdb.org/t/p/original/tRaD9tu1Qjq9kcdgN4UHYgKzlqa.jpg",
             "server1_url": "https://ravok.buzz/video/4c5bcfec8584af0d967f1ab10179ca4b",
             "server2_url": "https://player.abyssplayer.com/PLY6VJLQ9"
@@ -4119,151 +4119,151 @@
         "season": 3,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/pjnVvLF7dkrUf5A7FScFQxKZQ1t.jpg",
             "server1_url": "https://ravok.buzz/video/d5e2fbef30a4eb668a203060ec8e5eef",
             "server2_url": "https://player.abyssplayer.com/mCQt8PV_B"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/2JiTX9BNFKxdy6nCCzYDJRj55uX.jpg",
             "server1_url": "https://ravok.buzz/video/6c97cd07663b099253bc569fe8d342bb",
             "server2_url": "https://player.abyssplayer.com/UVSoWAOMJ"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/A4fGP3dSlUXqs0grDPCilYgkTYi.jpg",
             "server1_url": "https://ravok.buzz/video/f1e2b2c9255d552500a833ac828cd635",
             "server2_url": "https://player.abyssplayer.com/eXNGSrNpxA"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/fkAD0clQnyfYjfNrSr7jD2vFOMh.jpg",
             "server1_url": "https://ravok.buzz/video/03255088ed63354a54e0e5ed957e9008",
             "server2_url": "https://player.abyssplayer.com/hnwJdLnU0-"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/7aPjqgFERzYc6UmzHEodlSb7yUH.jpg",
             "server1_url": "https://ravok.buzz/video/fd69dbe29f156a7ef876a40a94f65599",
             "server2_url": "https://player.abyssplayer.com/3vcq6IBIw"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/91gvAhWOsoHBBESZc6MkjLMOaLY.jpg",
             "server1_url": "https://ravok.buzz/video/be53d253d6bc3258a8160556dda3e9b2",
             "server2_url": "https://player.abyssplayer.com/26Ov-mnMN"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/fggqtGhkVwV19qFQrOMziHcjLOT.jpg",
             "server1_url": "https://ravok.buzz/video/619205da514e83f869515c782a328d3c",
             "server2_url": "https://player.abyssplayer.com/g-uSUcc1T"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/glltUgXwP24uFcBmPhfrKaesI08.jpg",
             "server1_url": "https://ravok.buzz/video/273448411df1962cba1db6c05b3213c9",
             "server2_url": "https://player.abyssplayer.com/3x9HJspYL"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/cRaSrEOmmUiwn42z309BxnpGIXz.jpg",
             "server1_url": "https://ravok.buzz/video/e77dbaf6759253c7c6d0efc5690369c7",
             "server2_url": "https://player.abyssplayer.com/eyoObYj8u"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/dFgp9h7hZuTJOuCSgiXXvKtuEBp.jpg",
             "server1_url": "https://ravok.buzz/video/f7e0b956540676a129760a3eae309294",
             "server2_url": "https://player.abyssplayer.com/s_UgRnknA"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/7kJcLTZsF1Kvxd2ElNz4ybO8UGb.jpg",
             "server1_url": "https://ravok.buzz/video/7e3b7a5bafcb0fa8e8dfe3ea6aca9186",
             "server2_url": "https://player.abyssplayer.com/H_L74QPc1"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/yleKjvyD5DXUnRKjbvOxJCPAhWG.jpg",
             "server1_url": "https://ravok.buzz/video/7b4773c039d539af17c883eb9283dd14",
             "server2_url": "https://player.abyssplayer.com/R5Cx7XPYQC"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/mUxkrWky8pUr3rdcV8OgO3JKFiA.jpg",
             "server1_url": "https://ravok.buzz/video/a3eb043e7bf775de87763e9f8121c953",
             "server2_url": "https://player.abyssplayer.com/Am9zKULLD"
           },
           {
-            "episode": null,
+            "episode": 14,
             "episode_img": "https://image.tmdb.org/t/p/original/pGogmBfjJAzQz3ocwirqN7bvjaT.jpg",
             "server1_url": "https://ravok.buzz/video/806fec5af7f5b48b8a31a003e171f3fb",
             "server2_url": "https://player.abyssplayer.com/S96Z62RcOv"
           },
           {
-            "episode": null,
+            "episode": 15,
             "episode_img": "https://image.tmdb.org/t/p/original/gpARjoAURqHvSxscBaTeTI2wouS.jpg",
             "server1_url": "https://ravok.buzz/video/b6cda17abb967ed28ec9610137aa45f7",
             "server2_url": "https://player.abyssplayer.com/gTv2ZpIhb"
           },
           {
-            "episode": null,
+            "episode": 16,
             "episode_img": "https://image.tmdb.org/t/p/original/gXLFmnOo3JkuehX8eRRRk5thpAa.jpg",
             "server1_url": "https://ravok.buzz/video/35936504a37d53e03abdfbc7318d9ec7",
             "server2_url": "https://player.abyssplayer.com/rVixT_kds"
           },
           {
-            "episode": null,
+            "episode": 17,
             "episode_img": "https://image.tmdb.org/t/p/original/oJvs5SmB3tsNDDCmAzySGH6zAku.jpg",
             "server1_url": "https://ravok.buzz/video/43e4e6a6f341e00671e123714de019a8",
             "server2_url": "https://player.abyssplayer.com/0__32yv-u"
           },
           {
-            "episode": null,
+            "episode": 18,
             "episode_img": "https://image.tmdb.org/t/p/original/ywZN4HBRmxZIPFySBHWonCfM2lk.jpg",
             "server1_url": "https://ravok.buzz/video/c8dfece5cc68249206e4690fc4737a8d",
             "server2_url": "https://player.abyssplayer.com/giQi29F1d"
           },
           {
-            "episode": null,
+            "episode": 19,
             "episode_img": "https://image.tmdb.org/t/p/original/fD2yK1bua0rWWnAcHMlT72D2Xfp.jpg",
             "server1_url": "https://ravok.buzz/video/2321994d85d661d792223f647000c65f",
             "server2_url": "https://player.abyssplayer.com/O7eGZ_iFu"
           },
           {
-            "episode": null,
+            "episode": 20,
             "episode_img": "https://image.tmdb.org/t/p/original/7DrBKSt7wy2977wQBbtIaCpDwgE.jpg",
             "server1_url": "https://ravok.buzz/video/7cc532d783a7461f227a5da8ea80bfe1",
             "server2_url": "https://player.abyssplayer.com/HzRjVG8Kcj"
           },
           {
-            "episode": null,
+            "episode": 21,
             "episode_img": "https://image.tmdb.org/t/p/original/6MSrGMZMZ6zILXEMqGgHrD9JttC.jpg",
             "server1_url": "https://ravok.buzz/video/f52854cc99ae1c1966b0a21d0127975b",
             "server2_url": "https://player.abyssplayer.com/0AQvr8c2L"
           },
           {
-            "episode": null,
+            "episode": 22,
             "episode_img": "https://image.tmdb.org/t/p/original/38B31AYuygAu6u6mrBOcKVQQ0FA.jpg",
             "server1_url": "https://ravok.buzz/video/81b073de9370ea873f548e31b8adc081",
             "server2_url": "https://player.abyssplayer.com/LNl0IvTgl"
           },
           {
-            "episode": null,
+            "episode": 23,
             "episode_img": "https://image.tmdb.org/t/p/original/9aWqAYr03K5LG5oa3bOrX6qOmP7.jpg",
             "server1_url": "https://ravok.buzz/video/777669af68dbccabc30c3b6bcaa81825",
             "server2_url": "https://player.abyssplayer.com/lRnDPj5st"
           },
           {
-            "episode": null,
+            "episode": 24,
             "episode_img": "https://image.tmdb.org/t/p/original/lTqwkYaOSyFHMMdFhOFcdJXsoXd.jpg",
             "server1_url": "https://ravok.buzz/video/b23975176653284f1f7356ba5539cfcb",
             "server2_url": "https://player.abyssplayer.com/wBaYKoPSN"
           },
           {
-            "episode": null,
+            "episode": 25,
             "episode_img": "https://image.tmdb.org/t/p/original/oyV0RbtOof998dVmjijBbCiviue.jpg",
             "server1_url": "https://ravok.buzz/video/20c9f5700da1088260df60fcc5df2b53",
             "server2_url": "https://player.abyssplayer.com/NF32Wr8yN3"
@@ -4274,151 +4274,151 @@
         "season": 4,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/dES7TRDGli7bNR1lT68STX9cf4m.jpg",
             "server1_url": "https://ravok.buzz/video/089d24462fdf4565642728e609db8a7c",
             "server2_url": "https://player.abyssplayer.com/qkU0CRcvR"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/4IlqzIKFGY0lD8GZybHbS13ozYB.jpg",
             "server1_url": "https://ravok.buzz/video/40b5f25a228570053bc64a043c3f1833",
             "server2_url": "https://player.abyssplayer.com/rbWdUlZzK"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/jfV7JGoiY9m5vGminjhuE9gTYWM.jpg",
             "server1_url": "https://ravok.buzz/video/46a558d97954d0692411c861cf78ef79",
             "server2_url": "https://player.abyssplayer.com/191YhjGMP"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/hPtozuYkTRt0vXl5v4IdKUshXxq.jpg",
             "server1_url": "https://ravok.buzz/video/2b45c629e577731c4df84fc34f936a89",
             "server2_url": "https://player.abyssplayer.com/4DtsFvQGQ"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/6xSlj42kvFobud9Jj1Utj38X5ho.jpg",
             "server1_url": "https://ravok.buzz/video/ffedf5be3a86e2ee281d54cdc97bc1cf",
             "server2_url": "https://player.abyssplayer.com/zqSh2ymtD"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/omt64UmtdSE9HhuTDclfLiRRw4l.jpg",
             "server1_url": "https://ravok.buzz/video/d827f12e35eae370ba9c65b7f6026695",
             "server2_url": "https://player.abyssplayer.com/LlwFMMu9b"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/lHye1zOrBxgBHIESLDJcSgGcHUb.jpg",
             "server1_url": "https://ravok.buzz/video/e6c2dc3dee4a51dcec3a876aa2339a78",
             "server2_url": "https://player.abyssplayer.com/ZqaeD4RJN"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/wWWdXsRozPFLt4VCDWPtAR4C6qD.jpg",
             "server1_url": "https://ravok.buzz/video/2d2ca7eedf739ef4c3800713ec482e1a",
             "server2_url": "https://player.abyssplayer.com/2trb8OC4E"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/ri65KrslHFXAe1Ewb1tTWzqfMKK.jpg",
             "server1_url": "https://ravok.buzz/video/f976b57bb9dd27aa2e7e7df2825893a6",
             "server2_url": "https://player.abyssplayer.com/qcQXek0KA"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/yozV28EeXAjh4SEJoiTt2BTE7F3.jpg",
             "server1_url": "https://ravok.buzz/video/6211080fa89981f66b1a0c9d55c61d0f",
             "server2_url": "https://player.abyssplayer.com/T_c7l0m7F"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/dSDTXH4pwn415tm1daIQ7kKT6pR.jpg",
             "server1_url": "https://ravok.buzz/video/e58aea67b01fa747687f038dfde066f6",
             "server2_url": "https://player.abyssplayer.com/Pxpi1RaZe"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/22rgsCKe7ZTkBUckpJAqWaSUoHB.jpg",
             "server1_url": "https://ravok.buzz/video/f516dfb84b9051ed85b89cdc3a8ab7f5",
             "server2_url": "https://player.abyssplayer.com/8UkKlLBRM"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/r9Dxr15uS6rXcPJPS6jMOnGCUHq.jpg",
             "server1_url": "https://ravok.buzz/video/49c0b9d84c2a16fcaf9d25694fda75e1",
             "server2_url": "https://player.abyssplayer.com/TnLgpMHiX"
           },
           {
-            "episode": null,
+            "episode": 14,
             "episode_img": "https://image.tmdb.org/t/p/original/b1MZBIDFoeqJD20Sqz6ksg50yLx.jpg",
             "server1_url": "https://ravok.buzz/video/046ddf96c233a273fd390c3d0b1a9aa4",
             "server2_url": "https://player.abyssplayer.com/zUZSfmQlX"
           },
           {
-            "episode": null,
+            "episode": 15,
             "episode_img": "https://image.tmdb.org/t/p/original/I5Ax3kqm8tQNJo9pUgUwXsa13s.jpg",
             "server1_url": "https://ravok.buzz/video/69dafe8b58066478aea48f3d0f384820",
             "server2_url": "https://player.abyssplayer.com/uyDwLXgfJ"
           },
           {
-            "episode": null,
+            "episode": 16,
             "episode_img": "https://image.tmdb.org/t/p/original/1EPTmLd1q4cj2vcMmjUdsiMEXLg.jpg",
             "server1_url": "https://ravok.buzz/video/f3ac63c91272f19ce97c7397825cc15f",
             "server2_url": "https://player.abyssplayer.com/VF4OzWhc4"
           },
           {
-            "episode": null,
+            "episode": 17,
             "episode_img": "https://image.tmdb.org/t/p/original/9wuMAO5fKC5sSXGgglrbuuCKt7g.jpg",
             "server1_url": "https://ravok.buzz/video/db9eeb7e678863649bce209842e0d164",
             "server2_url": "https://player.abyssplayer.com/DuhLKQ8j5"
           },
           {
-            "episode": null,
+            "episode": 18,
             "episode_img": "https://image.tmdb.org/t/p/original/olCmHUcQq6T0qQYdJeaccJ5GwhX.jpg",
             "server1_url": "https://ravok.buzz/video/88bfcf02e7f554f9e9ea350b699bc6a7",
             "server2_url": "https://player.abyssplayer.com/ynx9o1OxR"
           },
           {
-            "episode": null,
+            "episode": 19,
             "episode_img": "https://image.tmdb.org/t/p/original/kznjvco4DSQAjvyTgFPLdlQYFQQ.jpg",
             "server1_url": "https://ravok.buzz/video/778609db5dc7e1a8315717a9cdd8fd6f",
             "server2_url": "https://player.abyssplayer.com/pq-7wajL8c"
           },
           {
-            "episode": null,
+            "episode": 20,
             "episode_img": "https://image.tmdb.org/t/p/original/csmr4g86fPLJtoCUsfvRLRdKCdT.jpg",
             "server1_url": "https://ravok.buzz/video/68d309812548887400e375eaa036d2f1",
             "server2_url": "https://player.abyssplayer.com/OKHJ96NMf"
           },
           {
-            "episode": null,
+            "episode": 21,
             "episode_img": "https://image.tmdb.org/t/p/original/hGZtCiBp6yMKQqnz1XdoilhgVUQ.jpg",
             "server1_url": "https://ravok.buzz/video/426f990b332ef8193a61cc90516c1245",
             "server2_url": "https://player.abyssplayer.com/YhgQOhs8u"
           },
           {
-            "episode": null,
+            "episode": 22,
             "episode_img": "https://image.tmdb.org/t/p/original/a61IwJeorvJsj18lGwAvO6coYSD.jpg",
             "server1_url": "https://ravok.buzz/video/a11f9e533f28593768ebf87075ab34f2",
             "server2_url": "https://player.abyssplayer.com/DzlM8HNs2"
           },
           {
-            "episode": null,
+            "episode": 23,
             "episode_img": "https://image.tmdb.org/t/p/original/edQnTifT8rbZRQjn5Au2fR53TaV.jpg",
             "server1_url": "https://ravok.buzz/video/a70dc40477bc2adceef4d2c90f47eb82",
             "server2_url": "https://player.abyssplayer.com/IAeBtb1EA"
           },
           {
-            "episode": null,
+            "episode": 24,
             "episode_img": "https://image.tmdb.org/t/p/original/j1KX3vFTFpI7g71548rWFIERsez.jpg",
             "server1_url": "https://ravok.buzz/video/761c7920f470038d4c8a619c79eddd62",
             "server2_url": "https://player.abyssplayer.com/3E-8ZHP7W"
           },
           {
-            "episode": null,
+            "episode": 25,
             "episode_img": "https://image.tmdb.org/t/p/original/ezx0e3qH5eLVjwkDANLBsQwyOPA.jpg",
             "server1_url": "https://ravok.buzz/video/228bbc2f87caeb21bb7f6949fddcb91d",
             "server2_url": "https://player.abyssplayer.com/75r0sQlroz"
@@ -4429,151 +4429,151 @@
         "season": 5,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/8CPIZOfP1a8Vp5kluJn1Uh4uVNx.jpg",
             "server1_url": "https://ravok.buzz/video/95f8d9901ca8878e291552f001f67692",
             "server2_url": "https://player.abyssplayer.com/sFOL4VDa1"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/6Pl8NUbrBFkSG7C51nvFF8zNd9H.jpg",
             "server1_url": "https://ravok.buzz/video/cd0cbcc668fe4bc58e0af3cc7e0a653d",
             "server2_url": "https://player.abyssplayer.com/yIq0y0lDA"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/iyv4SjWGdAYU8vU1Cjn1vM7pa4V.jpg",
             "server1_url": "https://ravok.buzz/video/6150ccc6069bea6b5716254057a194ef",
             "server2_url": "https://player.abyssplayer.com/ZNmTj3RUp"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/amA3o0B1MVm3c3dqQqz9TE2Mgy3.jpg",
             "server1_url": "https://ravok.buzz/video/fe40fb944ee700392ed51bfe84dd4e3d",
             "server2_url": "https://player.abyssplayer.com/umRft_4X9"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/tcX2TCexx8Tea1PljP47q6hIVTp.jpg",
             "server1_url": "https://ravok.buzz/video/cc7e2b878868cbae992d1fb743995d8f",
             "server2_url": "https://player.abyssplayer.com/W6wZRpV2o"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/f3vHizOvj76lKPdsqSm6nRKU5Zx.jpg",
             "server1_url": "https://ravok.buzz/video/96671501524948bc3937b4b30d0e57b9",
             "server2_url": "https://player.abyssplayer.com/FqWNNh2O-"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/noEVg9zK1I8eQyzIJWXczfNeUAZ.jpg",
             "server1_url": "https://ravok.buzz/video/dc16622ddc767e6bc1200fe5df2fbdfb",
             "server2_url": "https://player.abyssplayer.com/JNmsPi-IH"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/aofET10h9MggFwqBdAebXQ5lBMZ.jpg",
             "server1_url": "https://ravok.buzz/video/0f46c64b74a6c964c674853a89796c8e",
             "server2_url": "https://player.abyssplayer.com/HldWDCQuz"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/5LxEDDIuC9s0rxQTTO7Vc7GxREm.jpg",
             "server1_url": "https://ravok.buzz/video/d6bcb486f72ae7b5dc68b5b7df7ec887",
             "server2_url": "https://player.abyssplayer.com/KU_f8W4mM"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/2xSykS8b8NMq9Zf0HphEUDuI3sx.jpg",
             "server1_url": "https://ravok.buzz/video/716e1b8c6cd17b771da77391355749f3",
             "server2_url": "https://player.abyssplayer.com/7pnm0GQch"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/7HQygLub7hpm5z0hPUgfnwfbKj.jpg",
             "server1_url": "https://ravok.buzz/video/80537a945c7aaa788ccfcdf1b99b5d8f",
             "server2_url": "https://player.abyssplayer.com/uoD2Kz6wC"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/u8UkMggEPOagPSdvLxrHmjXYESo.jpg",
             "server1_url": "https://ravok.buzz/video/ae1eaa32d10b6c886981755d579fb4d8",
             "server2_url": "https://player.abyssplayer.com/JDQr2SRUN"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/kGp4BSw5G6RSlfrFu5KyKQJKcGA.jpg",
             "server1_url": "https://ravok.buzz/video/fa2431bf9d65058fe34e9713e32d60e6",
             "server2_url": "https://player.abyssplayer.com/Nj1ove6Ko"
           },
           {
-            "episode": null,
+            "episode": 14,
             "episode_img": "https://image.tmdb.org/t/p/original/y26vP3GNxr0GKp8FpDAqFVaf0T2.jpg",
             "server1_url": "https://ravok.buzz/video/5b8e4fd39d9786228649a8a8bec4e008",
             "server2_url": "https://player.abyssplayer.com/1V6qYnEHV"
           },
           {
-            "episode": null,
+            "episode": 15,
             "episode_img": "https://image.tmdb.org/t/p/original/5ZCgkR7qW0zt8fLcNpq4AwBfImA.jpg",
             "server1_url": "https://ravok.buzz/video/c3614206a443012045cfd75d2600af2d",
             "server2_url": "https://player.abyssplayer.com/HjOl5b1Ux"
           },
           {
-            "episode": null,
+            "episode": 16,
             "episode_img": "https://image.tmdb.org/t/p/original/jHJ1K3bLwyWUpWQdMmQTgbsArgD.jpg",
             "server1_url": "https://ravok.buzz/video/43351f7bf9a215be70c2c2caa7555002",
             "server2_url": "https://player.abyssplayer.com/UOTk3MqSD"
           },
           {
-            "episode": null,
+            "episode": 17,
             "episode_img": "https://image.tmdb.org/t/p/original/ly9mbSYjQ6WtHMgGmEDUysH8LYy.jpg",
             "server1_url": "https://ravok.buzz/video/1177967c7957072da3dc1db4ceb30e7a",
             "server2_url": "https://player.abyssplayer.com/D-QNOwrU7"
           },
           {
-            "episode": null,
+            "episode": 18,
             "episode_img": "https://image.tmdb.org/t/p/original/7NcH9EcEi8DquaoPZLJHZINdPTc.jpg",
             "server1_url": "https://ravok.buzz/video/98e6f17209029f4ae6dc9d88ec8eac2c",
             "server2_url": "https://player.abyssplayer.com/5c2gNR-3L"
           },
           {
-            "episode": null,
+            "episode": 19,
             "episode_img": "https://image.tmdb.org/t/p/original/8IlUai9X6BqUgET8PnSqaNh8nPR.jpg",
             "server1_url": "https://ravok.buzz/video/47810f956e3d8fb8a32fb276448b464d",
             "server2_url": "https://player.abyssplayer.com/095wxPGSO"
           },
           {
-            "episode": null,
+            "episode": 20,
             "episode_img": "https://image.tmdb.org/t/p/original/cxrJ6Xogi0QPAQQLhG0hdUqs9xc.jpg",
             "server1_url": "https://ravok.buzz/video/5f6371c9126149517d9ba475def53139",
             "server2_url": "https://player.abyssplayer.com/uIg7JyFBP"
           },
           {
-            "episode": null,
+            "episode": 21,
             "episode_img": "https://image.tmdb.org/t/p/original/zfmfiPLMoWHy3ImGJUHK7Yqnw3F.jpg",
             "server1_url": "https://ravok.buzz/video/229754d7799160502a143a72f6789927",
             "server2_url": "https://player.abyssplayer.com/70UJa4Emk"
           },
           {
-            "episode": null,
+            "episode": 22,
             "episode_img": "https://image.tmdb.org/t/p/original/vWb1grROKwo0vMnqK8T7NkvbN4g.jpg",
             "server1_url": "https://ravok.buzz/video/16026d60ff9b54410b3435b403afd226",
             "server2_url": "https://player.abyssplayer.com/HDeP_7-Ay"
           },
           {
-            "episode": null,
+            "episode": 23,
             "episode_img": "https://image.tmdb.org/t/p/original/fSnuPIqjZD3sWRFIRf6o3gJWZiH.jpg",
             "server1_url": "https://ravok.buzz/video/130f1a8e9e102707f3f91b010f151b0b",
             "server2_url": "https://player.abyssplayer.com/7JVQa2ex1"
           },
           {
-            "episode": null,
+            "episode": 24,
             "episode_img": "https://image.tmdb.org/t/p/original/5jZdL7gz8bfLKfSk3JQlSu5aPhQ.jpg",
             "server1_url": "https://ravok.buzz/video/e069ea4c9c233d36ff9c7f329bc08ff1",
             "server2_url": "https://player.abyssplayer.com/PRIIPE-pG"
           },
           {
-            "episode": null,
+            "episode": 25,
             "episode_img": "https://image.tmdb.org/t/p/original/uVzigBe3X9v1r8oJSHHCQig3YHq.jpg",
             "server1_url": "https://ravok.buzz/video/3de568f8597b94bda53149c7d7f5958c",
             "server2_url": "https://player.abyssplayer.com/koJkF8Sak"
@@ -4584,151 +4584,151 @@
         "season": 6,
         "episodes": [
           {
-            "episode": null,
+            "episode": 1,
             "episode_img": "https://image.tmdb.org/t/p/original/ezH8zW6UB11eCXBR4rDI1SuQ5gs.jpg",
             "server1_url": "https://ravok.buzz/video/243facb29564e7b448834a7c9d901201",
             "server2_url": "https://player.abyssplayer.com/Y-fqaezNm"
           },
           {
-            "episode": null,
+            "episode": 2,
             "episode_img": "https://image.tmdb.org/t/p/original/7iCmJKtbHHprGjc9Li5o6inRj1o.jpg",
             "server1_url": "https://ravok.buzz/video/a07c2f3b3b907aaf8436a26c6d77f0a2",
             "server2_url": "https://player.abyssplayer.com/EqAPk8j6a"
           },
           {
-            "episode": null,
+            "episode": 3,
             "episode_img": "https://image.tmdb.org/t/p/original/aXmXFwXn6NByM8jvBBfCOzgeA1i.jpg",
             "server1_url": "https://ravok.buzz/video/d5e2c0adad503c91f91df240d0cd4e49",
             "server2_url": "https://player.abyssplayer.com/KZlPoVag1"
           },
           {
-            "episode": null,
+            "episode": 4,
             "episode_img": "https://image.tmdb.org/t/p/original/44YFYHAuyPR9jDI1JMpWrolw5dO.jpg",
             "server1_url": "https://ravok.buzz/video/635440afdfc39fe37995fed127d7df4f",
             "server2_url": "https://player.abyssplayer.com/1A9Mf8_4Y"
           },
           {
-            "episode": null,
+            "episode": 5,
             "episode_img": "https://image.tmdb.org/t/p/original/6sO5q3PkOHveC0RGfB6hZF0GrXx.jpg",
             "server1_url": "https://ravok.buzz/video/ce6c92303f38d297e263c7180f03d402",
             "server2_url": "https://player.abyssplayer.com/PqF9TKX1S"
           },
           {
-            "episode": null,
+            "episode": 6,
             "episode_img": "https://image.tmdb.org/t/p/original/a0kfNp0J2ZyjJcZZCilb3wml1lF.jpg",
             "server1_url": "https://ravok.buzz/video/38651c4450f87348fcbe1f992746a954",
             "server2_url": "https://player.abyssplayer.com/lRuc49-X8"
           },
           {
-            "episode": null,
+            "episode": 7,
             "episode_img": "https://image.tmdb.org/t/p/original/6mnUhO9gWWqhx864Ilg46lPBVrX.jpg",
             "server1_url": "https://ravok.buzz/video/c2ba1bc54b239208cb37b901c0d3b363",
             "server2_url": "https://player.abyssplayer.com/u7cjtz329"
           },
           {
-            "episode": null,
+            "episode": 8,
             "episode_img": "https://image.tmdb.org/t/p/original/szj1iO0Zpwljx9eF9d4dQ5WPM7h.jpg",
             "server1_url": "https://ravok.buzz/video/f6c79f4af478638c39b206ec30ab166b",
             "server2_url": "https://player.abyssplayer.com/T3A6HS5LV"
           },
           {
-            "episode": null,
+            "episode": 9,
             "episode_img": "https://image.tmdb.org/t/p/original/6AkMU8GuKKGJhDNe5YPkJiOlo8h.jpg",
             "server1_url": "https://ravok.buzz/video/d6288499d0083cc34e60a077b7c4b3e1",
             "server2_url": "https://player.abyssplayer.com/aBq5t1eq25"
           },
           {
-            "episode": null,
+            "episode": 10,
             "episode_img": "https://image.tmdb.org/t/p/original/3HHHSGbSXdY2hLF5aerh8p5gWZc.jpg",
             "server1_url": "https://ravok.buzz/video/2d3acd3e240c61820625fff66a19938f",
             "server2_url": "https://player.abyssplayer.com/L_AeRI0nd"
           },
           {
-            "episode": null,
+            "episode": 11,
             "episode_img": "https://image.tmdb.org/t/p/original/4mceUKrI8Jk11Z9vxN238IJdM5Q.jpg",
             "server1_url": "https://ravok.buzz/video/04ad5632029cbfbed8e136e5f6f7ddfa",
             "server2_url": "https://player.abyssplayer.com/FTRcRoY5EA"
           },
           {
-            "episode": null,
+            "episode": 12,
             "episode_img": "https://image.tmdb.org/t/p/original/y7PY9Xt86AYaBSC1eNateMgWKcE.jpg",
             "server1_url": "https://ravok.buzz/video/4cb811134b9d39fc3104bd06ce75abad",
             "server2_url": "https://player.abyssplayer.com/kNCJsGrUS"
           },
           {
-            "episode": null,
+            "episode": 13,
             "episode_img": "https://image.tmdb.org/t/p/original/xM0yAQk6A8nFTJx0CD327PtanvG.jpg",
             "server1_url": "https://ravok.buzz/video/bbaa9d6a1445eac881750bea6053f564",
             "server2_url": "https://player.abyssplayer.com/PgmRvWlfX"
           },
           {
-            "episode": null,
+            "episode": 14,
             "episode_img": "https://image.tmdb.org/t/p/original/a6y9e7wCPbWxrzA3Uhj3F1bnYwW.jpg",
             "server1_url": "https://ravok.buzz/video/0233f3bb964cf325a30f8b1c2ed2da93",
             "server2_url": "https://player.abyssplayer.com/oeiGHR9nr"
           },
           {
-            "episode": null,
+            "episode": 15,
             "episode_img": "https://image.tmdb.org/t/p/original/faKL4xUY6UvROUMJYsWjYOPj9Jw.jpg",
             "server1_url": "https://ravok.buzz/video/26505e0494662534f633586941b77d0c",
             "server2_url": "https://player.abyssplayer.com/g_P2tvbwm"
           },
           {
-            "episode": null,
+            "episode": 16,
             "episode_img": "https://image.tmdb.org/t/p/original/yeWoqC48XOOrwMLJt8jkgrJyN1r.jpg",
             "server1_url": "https://ravok.buzz/video/ccbd8ca962b80445df1f7f38c57759f0",
             "server2_url": "https://player.abyssplayer.com/WypySn2FU"
           },
           {
-            "episode": null,
+            "episode": 17,
             "episode_img": "https://image.tmdb.org/t/p/original/aLzD6lxekNUnpHF22dpMB6PmEd9.jpg",
             "server1_url": "https://ravok.buzz/video/66e8ba8216a1e152d72653d99a4f03ab",
             "server2_url": "https://player.abyssplayer.com/-iiL_X3qC"
           },
           {
-            "episode": null,
+            "episode": 18,
             "episode_img": "https://image.tmdb.org/t/p/original/rFN8Abn3ZChkhJ2UXZ7yiZPmvYt.jpg",
             "server1_url": "https://ravok.buzz/video/eb76c035d5d0a2bd2a0d0834b93c9c26",
             "server2_url": "https://player.abyssplayer.com/3XzNrS22W"
           },
           {
-            "episode": null,
+            "episode": 19,
             "episode_img": "https://image.tmdb.org/t/p/original/qsuiAqpcq21c04060f1WDCNpX19.jpg",
             "server1_url": "https://ravok.buzz/video/53ed35c74a2ec275b837374f04396c03",
             "server2_url": "https://player.abyssplayer.com/JE3hw74Vf"
           },
           {
-            "episode": null,
+            "episode": 20,
             "episode_img": "https://image.tmdb.org/t/p/original/qS6YnhRhc6YeKIEZZtETXH60fwU.jpg",
             "server1_url": "https://ravok.buzz/video/2b8eba3cb0d0f1d761cb74d94a5ace36",
             "server2_url": "https://player.abyssplayer.com/Zuo1rk8iP"
           },
           {
-            "episode": null,
+            "episode": 21,
             "episode_img": "https://image.tmdb.org/t/p/original/lDWHItqpBBNqDB4P7HGCQru0eFe.jpg",
             "server1_url": "https://ravok.buzz/video/51de85ddd068f0bc787691d356176df9",
             "server2_url": "https://player.abyssplayer.com/29vkmi6mPs"
           },
           {
-            "episode": null,
+            "episode": 22,
             "episode_img": "https://image.tmdb.org/t/p/original/bMWCBl25zteAeMj7MycB2D99bC2.jpg",
             "server1_url": "https://ravok.buzz/video/cd0f74b5955dc87fd0605745c4b49ee8",
             "server2_url": "https://player.abyssplayer.com/VbenLWqrT"
           },
           {
-            "episode": null,
+            "episode": 23,
             "episode_img": "https://image.tmdb.org/t/p/original/5iwVOV442xICdQxlirhYkSE0rq8.jpg",
             "server1_url": "https://ravok.buzz/video/a376033f78e144f494bfc743c0be3330",
             "server2_url": "https://player.abyssplayer.com/4UJLTbfb-"
           },
           {
-            "episode": null,
+            "episode": 24,
             "episode_img": "https://image.tmdb.org/t/p/original/p8myRZUU0fnUoNkUlnqnVrjMdY.jpg",
             "server1_url": "https://ravok.buzz/video/743394beff4b1282ba735e5e3723ed74",
             "server2_url": "https://player.abyssplayer.com/6vbVZeRQz"
           },
           {
-            "episode": null,
+            "episode": 25,
             "episode_img": "https://image.tmdb.org/t/p/original/4xERRuWvV59p6wssrakxi4kLynO.jpg",
             "server1_url": "https://ravok.buzz/video/074177d3eb6371e32c16c55a3b8f706b",
             "server2_url": "https://player.abyssplayer.com/D-UxgPaAY"
